@@ -36,3 +36,4 @@ public partial class App : Application
   <string>weathericons-regular-webfont.ttf</string>
 </array>
 ```
+[[https://github.com/thudugala/Plugin.Glypher/blob/master/screenshots/fontMap.png|alt=font map]]
