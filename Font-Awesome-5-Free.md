@@ -38,3 +38,5 @@ public partial class App : Application
   <string>Font Awesome 5 Free-Solid-900.otf</string>
 </array>
 ```
+
+[[https://github.com/thudugala/Plugin.Glypher/blob/master/screenshots/fontMap.png|alt=font map]]
