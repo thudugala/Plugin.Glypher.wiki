@@ -2,6 +2,7 @@
 # Plugin.Glypher.FontAwesome5Pro
 
 - Download Fonts from https://fontawesome.com/
+- Install this package into your shared project. There is no need to install it in your platform specific projects.
 
 ## .NET Standard Projest
 
@@ -9,26 +10,60 @@
 
 ```csharp
 public partial class App : Application
+{
+    public App()
     {
-        public App()
-        {
-            InitializeComponent();
+        InitializeComponent();
+        
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphList));
 
-            GlyphRegister.Current.Init(typeof(GlyphList));
-
-            MainPage = new NavigationPage(new MainPage());
-        }
+        MainPage = new NavigationPage(new MainPage());
     }
+}
 ```
 
 ## Android Project
 
-- Add fonts to `Assets` folder, font names must be "Font Awesome 5 Brands-Regular-400.otf", "Font Awesome 5 Pro-Light-300.otf", "Font Awesome 5 Pro-Regular-400.otf", "Font Awesome 5 Pro-Solid-900.otf"
+- Add fonts to `Assets` folder.
+- Font names must be 
+  - Font Awesome 5 Brands-Regular-400.otf 
+  - Font Awesome 5 Pro-Light-300.otf
+  - Font Awesome 5 Pro-Regular-400.otf
+  - Font Awesome 5 Pro-Solid-900.otf
+- You can change font names
+
+```csharp
+public partial class App : Application
+{
+    public App()
+    {
+        InitializeComponent();
+
+        var glyphFont = Plugin.Glypher.FontAwesome5Pro.GlyphFont.Current;
+        switch (Device.RuntimePlatform)
+        {
+            case Device.Android:
+                glyphFont.Brand = "font name.otf#Font Awesome 5 Brands Regular";
+                glyphFont.Light = "font name.otf#Font Awesome 5 Pro Light";
+                glyphFont.Regular = "font name.otf#Font Awesome 5 Pro Regular";
+                glyphFont.Solid = "font name.otf#Font Awesome 5 Pro Solid";
+                break;
+        };
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphList));
+
+        MainPage = new NavigationPage(new MainPage());
+    }
+}
+```
 
 ## iOS Project
 
-- Add fonts to `Resources` folder, font names must be "Font Awesome 5 Brands-Regular-400.otf", "Font Awesome 5 Pro-Light-300.otf", "Font Awesome 5 Pro-Regular-400.otf", "Font Awesome 5 Pro-Solid-900.otf"
-
+- Add fonts to `Resources` folder.
+- Font names must be 
+  - Font Awesome 5 Brands-Regular-400.otf 
+  - Font Awesome 5 Pro-Light-300.otf
+  - Font Awesome 5 Pro-Regular-400.otf
+  - Font Awesome 5 Pro-Solid-900.otf
 - Modify `Info.plist` by add below code.
 
 ```XML
@@ -38,6 +73,16 @@ public partial class App : Application
   <string>Font Awesome 5 Pro-Light-300.otf</string>
   <string>Font Awesome 5 Pro-Regular-400.otf</string>
   <string>Font Awesome 5 Pro-Solid-900.otf</string>
+</array>
+```
+- You can change font names
+```XML
+<key>UIAppFonts</key>
+<array>
+  <string>font name.otf</string>
+  <string>font name.otf</string>
+  <string>font name.otf</string>
+  <string>font name.otf</string>
 </array>
 ```
 
