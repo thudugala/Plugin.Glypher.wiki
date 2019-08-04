@@ -14,7 +14,9 @@ public partial class App : Application
     {
         InitializeComponent();
         
-        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Free.GlyphList));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Free.GlyphListBrand));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Free.GlyphListRegular));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Free.GlyphListSolid));
 
         MainPage = new NavigationPage(new MainPage());
     }
@@ -46,7 +48,9 @@ public partial class App : Application
                 glyphFont.Solid = "font name.otf#Font Awesome 5 Free Solid";
                 break;
         };
-        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Free.GlyphList));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Free.GlyphListBrand));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Free.GlyphListRegular));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Free.GlyphListSolid));
 
         MainPage = new NavigationPage(new MainPage());
     }
