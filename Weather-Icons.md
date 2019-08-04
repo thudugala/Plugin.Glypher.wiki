@@ -1,11 +1,11 @@
 # Plugin.Glypher.WeatherIcons
 
 - Download Fonts from https://erikflowers.github.io/weather-icons/
+- Install this package into your shared project. There is no need to install it in your platform specific projects.
 
 ## .NET Standard Projest
 
 - Reference `Plugin.Glypher.WeatherIcons` [![NuGet](https://img.shields.io/nuget/v/Plugin.Glypher.WeatherIcons.svg?label=NuGet)](https://www.nuget.org/packages/Plugin.Glypher.WeatherIcons/)
-- Install this package into your shared project. There is no need to install it in your platform specific projects.
 
 ```csharp
 public partial class App : Application
