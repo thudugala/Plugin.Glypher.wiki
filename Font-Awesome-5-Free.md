@@ -1,6 +1,7 @@
 # Plugin.Glypher.FontAwesome5Free
 
 - Download Fonts from https://fontawesome.com/
+- Install this package into your shared project. There is no need to install it in your platform specific projects.
 
 ## .NET Standard Projest
 
