@@ -15,7 +15,11 @@ public partial class App : Application
     {
         InitializeComponent();
         
-        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphList));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphListBrand));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphListDuotone));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphListLight));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphListRegular));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphListSolid));
 
         MainPage = new NavigationPage(new MainPage());
     }
@@ -27,6 +31,7 @@ public partial class App : Application
 - Add fonts to `Assets` folder.
 - Font names must be 
   - Font Awesome 5 Brands-Regular-400.otf 
+  - Font Awesome 5 Duotone-Solid-900.otf
   - Font Awesome 5 Pro-Light-300.otf
   - Font Awesome 5 Pro-Regular-400.otf
   - Font Awesome 5 Pro-Solid-900.otf
@@ -44,12 +49,17 @@ public partial class App : Application
         {
             case Device.Android:
                 glyphFont.Brand = "font name.otf#Font Awesome 5 Brands Regular";
+                glyphFont.Duotone = "fontAwesomeBrands.ttf#Font Awesome 5 Duotone-Solid";
                 glyphFont.Light = "font name.otf#Font Awesome 5 Pro Light";
                 glyphFont.Regular = "font name.otf#Font Awesome 5 Pro Regular";
                 glyphFont.Solid = "font name.otf#Font Awesome 5 Pro Solid";
                 break;
         };
-        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphList));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphListBrand));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphListDuotone));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphListLight));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphListRegular));
+        GlyphRegister.Current.Init(typeof(Plugin.Glypher.FontAwesome5Pro.GlyphListSolid));
 
         MainPage = new NavigationPage(new MainPage());
     }
@@ -61,6 +71,7 @@ public partial class App : Application
 - Add fonts to `Resources` folder.
 - Font names must be 
   - Font Awesome 5 Brands-Regular-400.otf 
+  - Font Awesome 5 Duotone-Solid-900.otf
   - Font Awesome 5 Pro-Light-300.otf
   - Font Awesome 5 Pro-Regular-400.otf
   - Font Awesome 5 Pro-Solid-900.otf
@@ -70,6 +81,7 @@ public partial class App : Application
 <key>UIAppFonts</key>
 <array>
   <string>Font Awesome 5 Brands-Regular-400.otf</string>
+  <string>Font Awesome 5 Duotone-Solid-900.otf</string>
   <string>Font Awesome 5 Pro-Light-300.otf</string>
   <string>Font Awesome 5 Pro-Regular-400.otf</string>
   <string>Font Awesome 5 Pro-Solid-900.otf</string>
@@ -79,6 +91,7 @@ public partial class App : Application
 ```XML
 <key>UIAppFonts</key>
 <array>
+  <string>font name.otf</string>
   <string>font name.otf</string>
   <string>font name.otf</string>
   <string>font name.otf</string>
