@@ -6,7 +6,6 @@
 ## .NET Standard Projest
 
 - Reference `Plugin.Glypher.FontAwesome5Free` [![NuGet](https://img.shields.io/nuget/v/Plugin.Glypher.FontAwesome5Free.svg?label=NuGet)](https://www.nuget.org/packages/Plugin.Glypher.FontAwesome5Free/) 
-- Install this package into your shared project. There is no need to install it in your platform specific projects.
 
 ```csharp
 public partial class App : Application
